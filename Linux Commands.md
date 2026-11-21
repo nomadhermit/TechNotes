@@ -4,3 +4,9 @@ Inspect active inhibitors - To see everything currently blocking shutdown or reb
 ```
 systemd-inhibit --list
 ```
+
+Finish interrupted APT configuration interactively in your current terminal:
+
+```
+sudo dpkg --configure -a
+```
